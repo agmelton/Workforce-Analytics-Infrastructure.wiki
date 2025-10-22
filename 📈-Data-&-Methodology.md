@@ -1,4 +1,3 @@
-# Data & Methodology
 
 ### Overview
 All analyses are implemented in Python using `pandas`, `numpy`, `matplotlib`, `seaborn`, and, where needed, `scikit-learn`.
