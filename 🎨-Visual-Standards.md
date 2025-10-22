@@ -1,4 +1,3 @@
-# Visual Standards
 
 ### Color Palette
 | Purpose | Hex | Example |
