@@ -1,14 +1,20 @@
-# Workforce Analytics Portfolio Wiki
+Welcome to the Wiki for **Workforce Analytics Infrastructure**, part of Anna Grace Melton’s Data Analytics Portfolio.
 
-Welcome to the documentation hub for **Anna Grace Melton’s Workforce Analytics Portfolio**.
+### 📊 Overview
+This project builds a data-driven HR analytics framework to monitor recruitment efficiency and workforce performance.  
+Using internally consistent synthetic data, it measures time-to-fill, hiring stage durations, and departmental hiring trends to identify process improvement opportunities.
 
-### 📊 Projects
-- [Workforce Analytics Infrastructure](https://github.com/agmelton/workforce-analytics-infrastructure)
-- [Retail & Manufacturing Analytics](https://github.com/agmelton/retail-manufacturing-analytics)
-- [Donor Intelligence System](https://github.com/agmelton/donor-intelligence-system)
-- [Digital Compliance Framework](https://github.com/agmelton/digital-compliance-framework)
+### 🔍 Key Visuals
+- Average time-to-fill trend  
+- Hiring stage duration comparison  
+- Time-to-fill by department  
+- Hires by department  
 
-### 📘 About
-This Wiki documents the analytical methods, visualization standards, and governance practices behind each project.  
-All datasets are synthetic and designed for demonstration purposes.
+**Live Dashboard:**  
+[View on GitHub Pages →](https://agmelton.github.io/workforce-analytics-infrastructure/dashboard/)
 
+### 📘 Documentation
+- [Data & Methodology](./Data-&-Methodology)  
+- [Visual Standards](./Visual-Standards)  
+- [Reproducibility Guide](./Reproducibility-Guide)  
+- [Governance & Security](./Governance-&-Security)
