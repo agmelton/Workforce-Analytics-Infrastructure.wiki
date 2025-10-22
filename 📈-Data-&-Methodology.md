@@ -2,13 +2,6 @@
 ### Overview
 All analyses are implemented in Python using `pandas`, `numpy`, `matplotlib`, `seaborn`, and, where needed, `scikit-learn`.
 
-### Projects at a glance
-| Project | Key Focus | Data Volume |
-|----------|------------|-------------|
-| Workforce Analytics Infrastructure | HR efficiency – time-to-fill metrics | 340 rows |
-| Retail & Manufacturing Analytics | SKU forecasting & inventory | ~5 000 records |
-| Donor Intelligence System | Donor segmentation & LTV | 1 650 donors |
-| Digital Compliance Framework | PII detection & engagement | 200 comments |
 
 ### Common pipeline
 1. **Ingestion** – load `.csv` data from `/data/`.  
