@@ -1,7 +1,4 @@
 
----
-
-## 🛡️ **Governance & Security**
 
 ```markdown
 # Governance & Security
