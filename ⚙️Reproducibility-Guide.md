@@ -1,4 +1,3 @@
-# Reproducibility Guide
 
 ### Prerequisites
 - Python 3.9 +
